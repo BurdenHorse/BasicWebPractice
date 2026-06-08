@@ -67,4 +67,3 @@ app.loadCurrentSong(): Tải dữ liệu của bài hát hiện hành (tên, hì
 
 app.start(): Hàm khởi tạo, gọi gộp các chức năng khi ứng dụng vừa được khởi chạy.
 
-Tác giả: [Tên của bạn]
